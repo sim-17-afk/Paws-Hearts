@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Paws & Hearts — Giving Every Paw a Second Chance. A pet adoption and rescue platform dedicated to helping rescued animals find loving homes.">
+    <meta name="keywords" content="pet adoption, animal rescue, adopt a pet, dog adoption, cat adoption, volunteer, donate, animal welfare">
+    <meta name="author" content="Paws & Hearts">
+    <meta name="theme-color" content="#E8854A">
+    <title>Paws & Hearts — Find Your Forever Friend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ============ LOADING SCREEN ============ -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-paw">🐾</div>
+            <p>Loading Paws &amp; Hearts...</p>
+        </div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="navbar-logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">Paws & Hearts</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#pets">Adopt</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#rescue-stories">Stories</a></li>
+                <li><a href="#volunteer">Volunteer</a></li>
+                <li><a href="#donations">Donate</a></li>
+                <li><a href="#learning">Resources</a></li>
+                <li><a href="#emergency">Emergency</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero-pets.png" alt="Happy adopted pets" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <!-- Floating paw prints -->
+        <div class="floating-paws" aria-hidden="true">
+            <span class="floating-paw" style="top:10%;left:5%;animation-delay:0s">🐾</span>
+            <span class="floating-paw" style="top:20%;left:85%;animation-delay:1s">🐾</span>
+            <span class="floating-paw" style="top:60%;left:10%;animation-delay:2s">🐾</span>
+            <span class="floating-paw" style="top:70%;left:90%;animation-delay:0.5s">🐾</span>
+            <span class="floating-paw" style="top:40%;left:95%;animation-delay:1.5s">🐾</span>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <span>🏠</span> Giving Every Paw a Second Chance
+            </div>
+            <h1 class="hero-title">Find Your Forever Friend</h1>
+            <p class="hero-subtitle">Connecting rescued animals with loving families while building a compassionate community of adopters, volunteers, and animal lovers.</p>
+            <div class="hero-buttons">
+                <a href="#pets" class="btn btn-primary">
+                    <span>🐾</span> Adopt a Pet
+                </a>
+                <a href="#volunteer" class="btn btn-secondary">
+                    <span>🤝</span> Become a Volunteer
+                </a>
+                <a href="#donations" class="btn btn-outline">
+                    <span>❤️</span> Donate Now
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Pets Rescued</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="350">0</div>
+                    <div class="stat-label">Successful Adoptions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="120">0</div>
+                    <div class="stat-label">Active Volunteers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Partner Shelters</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="section section-cream">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">About Us</span>
+                <h2>Our Mission</h2>
+                <p>Paws & Hearts is a digital platform dedicated to rescuing, rehabilitating, and rehoming abandoned animals. Our goal is to create a world where every pet has a safe and loving home.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <div class="about-text">
+                        <h3>Who We Are</h3>
+                        <p>Founded with a simple belief — that every animal deserves love, safety, and a second chance — Paws & Hearts bridges the gap between rescued animals and caring families. We work tirelessly with shelters, veterinarians, and volunteers across the nation to make pet adoption accessible, joyful, and life-changing.</p>
+                        <p>Our platform is more than a website; it's a movement powered by compassion, community, and the unshakable bond between humans and animals.</p>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll">
+                    <img src="images/hero-pets.png" alt="Rescued pets finding love" loading="lazy">
+                    <div class="about-image-badge">
+                        <span class="badge-number">5+</span>
+                        <span class="badge-text">Years of Rescue</span>
+                    </div>
+                </div>
+            </div>
+            <div class="values-grid">
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon" style="background: rgba(232, 133, 74, 0.12)">
+                        <span>🎯</span>
+                    </div>
+                    <h4>Our Mission</h4>
+                    <p>To rescue, rehabilitate, and rehome abandoned animals, creating a compassionate bridge between shelters and loving families.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon" style="background: rgba(123, 175, 226, 0.12)">
+                        <span>🌟</span>
+                    </div>
+                    <h4>Our Vision</h4>
+                    <p>A world where no animal is without a home, where every community supports and protects its furry members.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon" style="background: rgba(76, 175, 125, 0.12)">
+                        <span>💚</span>
+                    </div>
+                    <h4>Core Values</h4>
+                    <p>Compassion, transparency, community-driven action, and an unwavering commitment to animal welfare and responsible adoption.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon" style="background: rgba(139, 111, 78, 0.12)">
+                        <span>📊</span>
+                    </div>
+                    <h4>Impact Highlights</h4>
+                    <p>Over 500 rescues, 350 adoptions, partnerships with 50+ shelters, and a growing family of 120 dedicated volunteers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PETS GALLERY ============ -->
+    <section id="pets" class="section section-white">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Adoption</span>
+                <h2>Meet Your Future Friend</h2>
+                <p>Every pet here has a story, a personality, and a dream — to find a forever home. Could yours be the one?</p>
+            </div>
+            <div class="filter-buttons animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All Pets</button>
+                <button class="filter-btn" data-filter="dog">🐕 Dogs</button>
+                <button class="filter-btn" data-filter="cat">🐈 Cats</button>
+            </div>
+            <div class="pets-grid">
+                <!-- Max -->
+                <div class="pet-card animate-on-scroll" data-category="dog">
+                    <div class="pet-image-wrap">
+                        <img src="images/pet-max.png" alt="Max – Golden Retriever" loading="lazy" class="pet-image">
+                        <span class="pet-badge badge-vaccinated">✅ Vaccinated</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Max</h3>
+                        <div class="pet-details">
+                            <span class="pet-tag">🐕 Golden Retriever</span>
+                            <span class="pet-tag">📅 2 Years</span>
+                        </div>
+                        <div class="pet-traits">
+                            <span class="trait">Friendly</span>
+                            <span class="trait">Energetic</span>
+                            <span class="trait">Trained</span>
+                        </div>
+                        <button class="pet-adopt-btn btn btn-primary">🐾 Adopt Max</button>
+                    </div>
+                </div>
+                <!-- Luna -->
+                <div class="pet-card animate-on-scroll" data-category="cat">
+                    <div class="pet-image-wrap">
+                        <img src="images/pet-luna.png" alt="Luna – Persian Cat" loading="lazy" class="pet-image">
+                        <span class="pet-badge badge-vaccinated">✅ Vaccinated</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Luna</h3>
+                        <div class="pet-details">
+                            <span class="pet-tag">🐈 Persian Cat</span>
+                            <span class="pet-tag">📅 1 Year</span>
+                        </div>
+                        <div class="pet-traits">
+                            <span class="trait">Calm</span>
+                            <span class="trait">Affectionate</span>
+                            <span class="trait">Indoor</span>
+                        </div>
+                        <button class="pet-adopt-btn btn btn-primary">🐾 Adopt Luna</button>
+                    </div>
+                </div>
+                <!-- Rocky -->
+                <div class="pet-card animate-on-scroll" data-category="dog">
+                    <div class="pet-image-wrap">
+                        <img src="images/pet-rocky.png" alt="Rocky – Indie Dog" loading="lazy" class="pet-image">
+                        <span class="pet-badge badge-vaccinated">✅ Vaccinated</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Rocky</h3>
+                        <div class="pet-details">
+                            <span class="pet-tag">🐕 Indie Dog</span>
+                            <span class="pet-tag">📅 3 Years</span>
+                        </div>
+                        <div class="pet-traits">
+                            <span class="trait">Loyal</span>
+                            <span class="trait">Playful</span>
+                            <span class="trait">Hardy</span>
+                        </div>
+                        <button class="pet-adopt-btn btn btn-primary">🐾 Adopt Rocky</button>
+                    </div>
+                </div>
+                <!-- Daisy -->
+                <div class="pet-card animate-on-scroll" data-category="dog">
+                    <div class="pet-image-wrap">
+                        <img src="images/pet-daisy.png" alt="Daisy – Labrador" loading="lazy" class="pet-image">
+                        <span class="pet-badge badge-vaccinated">✅ Vaccinated</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Daisy</h3>
+                        <div class="pet-details">
+                            <span class="pet-tag">🐕 Labrador</span>
+                            <span class="pet-tag">📅 8 Months</span>
+                        </div>
+                        <div class="pet-traits">
+                            <span class="trait">Loving</span>
+                            <span class="trait">Active</span>
+                            <span class="trait">Puppy</span>
+                        </div>
+                        <button class="pet-adopt-btn btn btn-primary">🐾 Adopt Daisy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PET MATCHING QUIZ ============ -->
+    <section id="quiz" class="section section-cream-dark">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Pet Quiz</span>
+                <h2>Find Your Perfect Companion</h2>
+                <p>Answer a few quick questions and we'll match you with your ideal furry friend!</p>
+            </div>
+            <div class="quiz-container animate-on-scroll">
+                <div class="quiz-card">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" id="quizProgressBar" style="width: 25%"></div>
+                    </div>
+                    <div id="quizContent">
+                        <!-- Quiz questions will be dynamically injected by JS -->
+                        <div class="quiz-question-wrap">
+                            <h3 class="quiz-question">What's your living situation?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-value="apartment">
+                                    <span class="quiz-option-icon">🏢</span>
+                                    <span class="quiz-option-text">Apartment</span>
+                                </button>
+                                <button class="quiz-option" data-value="house">
+                                    <span class="quiz-option-icon">🏡</span>
+                                    <span class="quiz-option-text">House with Yard</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quiz-nav">
+                        <button class="btn btn-outline quiz-back-btn" id="quizBack" disabled>← Back</button>
+                        <span class="quiz-step-indicator" id="quizStepIndicator">1 / 4</span>
+                        <button class="btn btn-primary quiz-next-btn" id="quizNext">Next →</button>
+                    </div>
+                </div>
+                <!-- Quiz Result (hidden initially) -->
+                <div class="quiz-result" id="quizResult" style="display:none;">
+                    <div class="quiz-result-card">
+                        <h3>🎉 Your Perfect Match!</h3>
+                        <div class="quiz-result-pet">
+                            <img src="images/pet-max.png" alt="Your match" id="quizResultImg" class="quiz-result-img">
+                            <div class="quiz-result-info">
+                                <h4 id="quizResultName">Max</h4>
+                                <p id="quizResultBreed">Golden Retriever</p>
+                                <p id="quizResultDesc">An energetic and friendly companion who loves outdoor adventures and will keep you active!</p>
+                            </div>
+                        </div>
+                        <div class="quiz-result-actions">
+                            <a href="#pets" class="btn btn-primary">Meet <span id="quizResultMeetName">Max</span></a>
+                            <button class="btn btn-outline" id="quizRetake">🔄 Retake Quiz</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RESCUE STORIES ============ -->
+    <section id="rescue-stories" class="section section-white">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Stories</span>
+                <h2>Rescue Stories That Inspire</h2>
+                <p>Every rescue is a story of hope, healing, and a second chance at life.</p>
+            </div>
+            <div class="rescue-feature animate-on-scroll">
+                <div class="rescue-images">
+                    <div class="rescue-img-card">
+                        <span class="rescue-img-label">Before</span>
+                        <img src="images/rescue-before.png" alt="Bella before rescue" loading="lazy">
+                    </div>
+                    <div class="rescue-img-card rescue-after">
+                        <span class="rescue-img-label label-after">After</span>
+                        <img src="images/pet-daisy.png" alt="Bella after adoption" loading="lazy">
+                    </div>
+                </div>
+                <div class="rescue-story-text">
+                    <h3>Bella's Journey</h3>
+                    <p>From a scared, injured pup found near a highway to a beloved family member — Bella's transformation reminds us why we do what we do.</p>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <span>1</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-phase">Rescue</div>
+                        <h4>Found Injured Near a Highway</h4>
+                        <p>Bella was discovered by a passerby, malnourished and with an injured leg. Our rescue team was alerted and arrived within the hour.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <span>2</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-phase">Treatment</div>
+                        <h4>Received Medical Treatment</h4>
+                        <p>Our partner veterinary clinic provided surgery, vaccinations, and ongoing treatment. Bella was a brave fighter throughout her recovery.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <span>3</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-phase">Foster Care</div>
+                        <h4>Loved in a Foster Home</h4>
+                        <p>A caring foster family gave Bella the warmth and patience she needed. She learned to trust humans again and blossomed into a playful pup.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot">
+                        <span>4</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-phase">Adopted! 🎉</div>
+                        <h4>Successfully Adopted</h4>
+                        <p>The Sharma family fell in love with Bella at first sight. Today, Bella has a garden to play in, a warm bed, and a family that adores her.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ADOPTION PROCESS ============ -->
+    <section id="adoption-process" class="section section-cream">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">How It Works</span>
+                <h2>Your Adoption Journey</h2>
+                <p>From application to welcome home — here's how you can give a rescued pet their forever home.</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step animate-on-scroll">
+                    <div class="step-icon">📝</div>
+                    <div class="step-number">1</div>
+                    <h4>Submit Application</h4>
+                    <p>Fill out our simple online adoption form with your details and preferences.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-icon">🔍</div>
+                    <div class="step-number">2</div>
+                    <h4>Verification Process</h4>
+                    <p>Our team reviews your application and verifies your readiness to adopt.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-icon">🤝</div>
+                    <div class="step-number">3</div>
+                    <h4>Meet & Greet</h4>
+                    <p>Visit the shelter to meet your potential new companion in person.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-icon">🏠</div>
+                    <div class="step-number">4</div>
+                    <h4>Home Assessment</h4>
+                    <p>A quick, friendly visit to ensure your home is a safe space for the pet.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-icon">✅</div>
+                    <div class="step-number">5</div>
+                    <h4>Adoption Approval</h4>
+                    <p>Once approved, you'll sign the adoption agreement and prepare for the big day.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-icon">🎉</div>
+                    <div class="step-number">6</div>
+                    <h4>Welcome Home!</h4>
+                    <p>Celebrate as your new furry family member comes home forever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ VOLUNTEER HUB ============ -->
+    <section id="volunteer" class="section section-volunteer">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Join Us</span>
+                <h2>Become a Hero for Animals</h2>
+                <p>Every act of kindness counts. Find a volunteer role that matches your passion and availability.</p>
+            </div>
+            <div class="volunteer-grid">
+                <div class="volunteer-cards">
+                    <div class="volunteer-card animate-on-scroll">
+                        <div class="volunteer-card-icon">🏠</div>
+                        <h4>Foster Parent</h4>
+                        <p>Open your home temporarily to a rescued animal until they find their forever family.</p>
+                    </div>
+                    <div class="volunteer-card animate-on-scroll">
+                        <div class="volunteer-card-icon">🚑</div>
+                        <h4>Rescue Volunteer</h4>
+                        <p>Join our field team to help rescue animals in distress from streets and danger zones.</p>
+                    </div>
+                    <div class="volunteer-card animate-on-scroll">
+                        <div class="volunteer-card-icon">🎪</div>
+                        <h4>Event Helper</h4>
+                        <p>Assist at adoption drives, fundraising events, and community awareness campaigns.</p>
+                    </div>
+                    <div class="volunteer-card animate-on-scroll">
+                        <div class="volunteer-card-icon">📱</div>
+                        <h4>Social Media Advocate</h4>
+                        <p>Help spread the word about our mission and available pets through social media.</p>
+                    </div>
+                    <div class="volunteer-card animate-on-scroll">
+                        <div class="volunteer-card-icon">💰</div>
+                        <h4>Fundraising Volunteer</h4>
+                        <p>Organize and support fundraising campaigns to sustain our rescue operations.</p>
+                    </div>
+                </div>
+                <div class="volunteer-form-wrap animate-on-scroll">
+                    <div class="volunteer-form-card">
+                        <h3>📝 Volunteer Registration</h3>
+                        <p>Fill in your details and we'll get back to you within 48 hours.</p>
+                        <form id="volunteer-form" class="volunteer-form">
+                            <div class="form-group">
+                                <label for="vol-name">Full Name *</label>
+                                <input type="text" id="vol-name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-email">Email Address *</label>
+                                <input type="email" id="vol-email" name="email" placeholder="your@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-phone">Phone Number *</label>
+                                <input type="tel" id="vol-phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-city">City</label>
+                                <input type="text" id="vol-city" name="city" placeholder="Your city">
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-role">Preferred Role *</label>
+                                <select id="vol-role" name="role" required>
+                                    <option value="">Select a role...</option>
+                                    <option value="foster">Foster Parent</option>
+                                    <option value="rescue">Rescue Volunteer</option>
+                                    <option value="event">Event Helper</option>
+                                    <option value="social">Social Media Advocate</option>
+                                    <option value="fundraising">Fundraising Volunteer</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-message">Why do you want to volunteer?</label>
+                                <textarea id="vol-message" name="message" rows="4" placeholder="Tell us about your motivation..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">🤝 Submit Application</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ LOST & FOUND ============ -->
+    <section id="lost-found" class="section section-white">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Community</span>
+                <h2>Lost & Found Pets</h2>
+                <p>Help reunite lost pets with their families. Report a lost or found pet in your area.</p>
+            </div>
+            <div class="lf-tabs animate-on-scroll">
+                <button class="lf-tab active" data-tab="lost">🔍 Report Lost Pet</button>
+                <button class="lf-tab" data-tab="found">🐾 Report Found Pet</button>
+            </div>
+            <div class="lf-content">
+                <!-- Lost Pet Panel -->
+                <div class="lf-panel active" id="panel-lost">
+                    <div class="lf-form-wrap">
+                        <form class="lf-form" id="lost-pet-form">
+                            <h3>🔍 Report a Lost Pet</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="lost-pet-name">Pet Name</label>
+                                    <input type="text" id="lost-pet-name" placeholder="e.g., Buddy">
+                                </div>
+                                <div class="form-group">
+                                    <label for="lost-pet-type">Pet Type</label>
+                                    <select id="lost-pet-type">
+                                        <option value="dog">Dog</option>
+                                        <option value="cat">Cat</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="lost-location">Last Seen Location</label>
+                                <input type="text" id="lost-location" placeholder="e.g., MG Road, Bangalore">
+                            </div>
+                            <div class="form-group">
+                                <label for="lost-contact">Contact Number</label>
+                                <input type="tel" id="lost-contact" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="lost-description">Description</label>
+                                <textarea id="lost-description" rows="3" placeholder="Color, size, identifying marks..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Upload Photo</label>
+                                <div class="file-upload" id="lost-file-upload">
+                                    <span class="file-upload-icon">📷</span>
+                                    <p>Drag & drop photo here or <strong>click to browse</strong></p>
+                                    <input type="file" accept="image/*" class="file-input" id="lost-photo">
+                                    <span class="file-name" id="lost-file-name"></span>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Submit Lost Pet Report</button>
+                        </form>
+                    </div>
+                    <div class="lf-existing">
+                        <h3>Recently Reported Lost</h3>
+                        <div class="lf-grid">
+                            <div class="lf-card">
+                                <img src="images/pet-max.png" alt="Lost pet - Buddy" loading="lazy">
+                                <div class="lf-card-info">
+                                    <h4>Buddy</h4>
+                                    <p class="lf-type">🐕 Golden Retriever</p>
+                                    <p class="lf-location">📍 Koramangala, Bangalore</p>
+                                    <p class="lf-date">🕐 Last seen: June 10, 2026</p>
+                                    <a href="tel:+919876543210" class="btn btn-outline btn-sm">📞 Contact Owner</a>
+                                </div>
+                            </div>
+                            <div class="lf-card">
+                                <img src="images/pet-luna.png" alt="Lost pet - Whiskers" loading="lazy">
+                                <div class="lf-card-info">
+                                    <h4>Whiskers</h4>
+                                    <p class="lf-type">🐈 Tabby Cat</p>
+                                    <p class="lf-location">📍 Indiranagar, Bangalore</p>
+                                    <p class="lf-date">🕐 Last seen: June 8, 2026</p>
+                                    <a href="tel:+919876543211" class="btn btn-outline btn-sm">📞 Contact Owner</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Found Pet Panel -->
+                <div class="lf-panel" id="panel-found">
+                    <div class="lf-form-wrap">
+                        <form class="lf-form" id="found-pet-form">
+                            <h3>🐾 Report a Found Pet</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="found-pet-type">Pet Type</label>
+                                    <select id="found-pet-type">
+                                        <option value="dog">Dog</option>
+                                        <option value="cat">Cat</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="found-pet-color">Color / Markings</label>
+                                    <input type="text" id="found-pet-color" placeholder="e.g., Brown with white spots">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="found-location">Found Location</label>
+                                <input type="text" id="found-location" placeholder="e.g., HSR Layout, Bangalore">
+                            </div>
+                            <div class="form-group">
+                                <label for="found-contact">Your Contact Number</label>
+                                <input type="tel" id="found-contact" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="found-description">Description</label>
+                                <textarea id="found-description" rows="3" placeholder="Condition, behavior, any collar or tags..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Upload Photo</label>
+                                <div class="file-upload" id="found-file-upload">
+                                    <span class="file-upload-icon">📷</span>
+                                    <p>Drag & drop photo here or <strong>click to browse</strong></p>
+                                    <input type="file" accept="image/*" class="file-input" id="found-photo">
+                                    <span class="file-name" id="found-file-name"></span>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Submit Found Pet Report</button>
+                        </form>
+                    </div>
+                    <div class="lf-existing">
+                        <h3>Recently Found Pets</h3>
+                        <div class="lf-grid">
+                            <div class="lf-card">
+                                <img src="images/pet-rocky.png" alt="Found pet" loading="lazy">
+                                <div class="lf-card-info">
+                                    <h4>Unknown Indie Dog</h4>
+                                    <p class="lf-type">🐕 Indie Dog, Brown</p>
+                                    <p class="lf-location">📍 JP Nagar, Bangalore</p>
+                                    <p class="lf-date">🕐 Found: June 11, 2026</p>
+                                    <a href="tel:+919876543212" class="btn btn-outline btn-sm">📞 Contact Finder</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ DONATION SECTION ============ -->
+    <section id="donations" class="section section-donation">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Support</span>
+                <h2>Your Contribution Saves Lives</h2>
+                <p>Every donation directly impacts the lives of rescued animals. Choose how you'd like to make a difference.</p>
+            </div>
+            <div class="donation-grid">
+                <div class="donation-card animate-on-scroll">
+                    <div class="donation-icon">🍖</div>
+                    <div class="donation-amount">₹500</div>
+                    <p class="donation-impact">Food for one rescued pet for a week</p>
+                    <p class="donation-desc">Nutritious meals that fuel recovery and bring joy to a hungry belly.</p>
+                    <button class="btn btn-outline donate-btn">Donate ₹500</button>
+                </div>
+                <div class="donation-card animate-on-scroll">
+                    <div class="donation-icon">💉</div>
+                    <div class="donation-amount">₹1,000</div>
+                    <p class="donation-impact">Vaccinations & basic care</p>
+                    <p class="donation-desc">Essential shots and check-ups that protect animals and prepare them for adoption.</p>
+                    <button class="btn btn-outline donate-btn">Donate ₹1,000</button>
+                </div>
+                <div class="donation-card animate-on-scroll">
+                    <div class="donation-icon">🏥</div>
+                    <div class="donation-amount">₹2,500</div>
+                    <p class="donation-impact">Medical treatment support</p>
+                    <p class="donation-desc">Surgeries, medications, and specialized care for injured or sick animals.</p>
+                    <button class="btn btn-outline donate-btn">Donate ₹2,500</button>
+                </div>
+                <div class="donation-card animate-on-scroll">
+                    <div class="donation-icon">🚁</div>
+                    <div class="donation-amount">₹5,000</div>
+                    <p class="donation-impact">Rescue mission sponsorship</p>
+                    <p class="donation-desc">Fund an entire rescue operation — transport, emergency care, and shelter setup.</p>
+                    <button class="btn btn-outline donate-btn">Donate ₹5,000</button>
+                </div>
+            </div>
+            <div class="donation-custom animate-on-scroll">
+                <div class="custom-donation-card">
+                    <h3>💝 Custom Donation</h3>
+                    <p>Every amount counts. Choose your own contribution.</p>
+                    <div class="custom-donation-input">
+                        <span class="currency-symbol">₹</span>
+                        <input type="number" placeholder="Enter amount" min="100" id="custom-amount">
+                        <button class="btn btn-primary donate-btn">Donate Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ LEARNING CENTER ============ -->
+    <section id="learning" class="section section-white">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Resources</span>
+                <h2>Pet Care Learning Center</h2>
+                <p>Expert tips and guides to help you become the best pet parent.</p>
+            </div>
+            <div class="articles-grid">
+                <div class="article-card featured animate-on-scroll">
+                    <div class="article-image">
+                        <img src="images/pet-daisy.png" alt="First day with your new pet" loading="lazy">
+                        <span class="article-category">New Adopters</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">First Day With Your New Pet</h3>
+                        <p class="article-excerpt">The first 24 hours with your adopted pet set the tone for your entire relationship. Here's how to make the transition smooth, safe, and filled with love.</p>
+                        <div class="article-meta">
+                            <span>📅 June 5, 2026</span>
+                            <span>⏱️ 8 min read</span>
+                        </div>
+                        <a href="#" class="article-link">Read More →</a>
+                    </div>
+                </div>
+                <div class="article-card animate-on-scroll">
+                    <div class="article-image">
+                        <img src="images/pet-max.png" alt="Dog training guide" loading="lazy">
+                        <span class="article-category">Training</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">Basic Dog Training Guide</h3>
+                        <p class="article-excerpt">Simple, positive-reinforcement techniques to teach your dog basic commands and good behavior.</p>
+                        <div class="article-meta">
+                            <span>📅 May 28, 2026</span>
+                            <span>⏱️ 6 min read</span>
+                        </div>
+                        <a href="#" class="article-link">Read More →</a>
+                    </div>
+                </div>
+                <div class="article-card animate-on-scroll">
+                    <div class="article-image">
+                        <img src="images/pet-luna.png" alt="Cat care essentials" loading="lazy">
+                        <span class="article-category">Cat Care</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">Cat Care Essentials</h3>
+                        <p class="article-excerpt">Everything you need to know about litter, nutrition, playtime, and keeping your cat healthy.</p>
+                        <div class="article-meta">
+                            <span>📅 May 20, 2026</span>
+                            <span>⏱️ 5 min read</span>
+                        </div>
+                        <a href="#" class="article-link">Read More →</a>
+                    </div>
+                </div>
+                <div class="article-card animate-on-scroll">
+                    <div class="article-image">
+                        <img src="images/pet-rocky.png" alt="Vaccination schedule" loading="lazy">
+                        <span class="article-category">Health</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">Vaccination Schedule Explained</h3>
+                        <p class="article-excerpt">A comprehensive guide to essential vaccinations for dogs and cats at every stage of life.</p>
+                        <div class="article-meta">
+                            <span>📅 May 14, 2026</span>
+                            <span>⏱️ 7 min read</span>
+                        </div>
+                        <a href="#" class="article-link">Read More →</a>
+                    </div>
+                </div>
+                <div class="article-card animate-on-scroll">
+                    <div class="article-image">
+                        <img src="images/hero-pets.png" alt="Healthy nutrition tips" loading="lazy">
+                        <span class="article-category">Nutrition</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">Healthy Nutrition Tips</h3>
+                        <p class="article-excerpt">What to feed your pet, portion sizes, and foods to avoid for a long, healthy life.</p>
+                        <div class="article-meta">
+                            <span>📅 May 6, 2026</span>
+                            <span>⏱️ 4 min read</span>
+                        </div>
+                        <a href="#" class="article-link">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ COMMUNITY GALLERY ============ -->
+    <section id="community" class="section section-cream">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Community</span>
+                <h2>Happy Tails, Happy Homes</h2>
+                <p>See the joy our adopted pets bring to their new families. Every photo is a happy ending.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll" tabindex="0">
+                    <img src="images/pet-max.png" alt="Max with the Johnson family" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Max with the Sharma Family 🐕❤️</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" tabindex="0">
+                    <img src="images/pet-luna.png" alt="Luna in her new home" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Luna found her purr-fect home 🐈💕</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" tabindex="0">
+                    <img src="images/pet-rocky.png" alt="Rocky playing outdoors" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Rocky loves his new backyard! 🐕🌿</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" tabindex="0">
+                    <img src="images/pet-daisy.png" alt="Daisy with kids" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Daisy & the kids are inseparable 🐾🏡</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" tabindex="0">
+                    <img src="images/rescue-before.png" alt="Before and after rescue" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Every rescue is a miracle ✨</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" tabindex="0">
+                    <img src="images/hero-pets.png" alt="Pets together" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Best friends forever 🐕🐈❤️</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonials -->
+            <div class="testimonials animate-on-scroll">
+                <h3 class="testimonials-title">What Our Adopters Say</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-quote">"Adopting Max from Paws & Hearts was the best decision we ever made. The team was incredibly supportive throughout the process!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩</div>
+                            <div>
+                                <strong>Priya Sharma</strong>
+                                <span>Adopted Max</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-quote">"Luna has brought so much peace and joy into my life. I can't imagine my apartment without her purring on my lap. Thank you!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨</div>
+                            <div>
+                                <strong>Arjun Mehta</strong>
+                                <span>Adopted Luna</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-quote">"The adoption process was smooth and transparent. Rocky is now the heart and soul of our family. Every kid deserves a dog like him!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨‍👩‍👧</div>
+                            <div>
+                                <strong>Deepa & Rahul</strong>
+                                <span>Adopted Rocky</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EMERGENCY SUPPORT ============ -->
+    <section id="emergency" class="section section-white">
+        <div class="container">
+            <div class="emergency-banner animate-on-scroll">
+                <div class="emergency-banner-content">
+                    <span class="emergency-icon">🚨</span>
+                    <div>
+                        <h3>Animal Emergency?</h3>
+                        <p>Call our 24/7 helpline for immediate assistance</p>
+                    </div>
+                    <a href="tel:18001234567" class="btn btn-primary emergency-call-btn">📞 1800-123-4567</a>
+                </div>
+            </div>
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Help</span>
+                <h2>Emergency Support</h2>
+                <p>Rapid response resources for animals in distress.</p>
+            </div>
+            <div class="emergency-grid">
+                <div class="emergency-card animate-on-scroll">
+                    <div class="emergency-card-icon" style="background: rgba(232, 133, 74, 0.12)">
+                        <span>🏥</span>
+                    </div>
+                    <h4>Partner Shelters</h4>
+                    <p>Over 50 verified shelters across India providing safe haven for rescued animals.</p>
+                    <div class="emergency-contact">
+                        <span>📍 Bangalore, Mumbai, Delhi, Chennai</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Find Nearest Shelter</button>
+                </div>
+                <div class="emergency-card animate-on-scroll">
+                    <div class="emergency-card-icon" style="background: rgba(123, 175, 226, 0.12)">
+                        <span>🩺</span>
+                    </div>
+                    <h4>Veterinary Clinics</h4>
+                    <p>Partner veterinary clinics offering subsidized care for rescued and adopted animals.</p>
+                    <div class="emergency-contact">
+                        <span>📞 +91 98765 43210</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Find a Vet</button>
+                </div>
+                <div class="emergency-card animate-on-scroll">
+                    <div class="emergency-card-icon" style="background: rgba(76, 175, 125, 0.12)">
+                        <span>🚑</span>
+                    </div>
+                    <h4>Rescue Contacts</h4>
+                    <p>Report animals in distress and our volunteer rescue team will respond within the hour.</p>
+                    <div class="emergency-contact">
+                        <span>📞 +91 98765 43211</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Report Now</button>
+                </div>
+                <div class="emergency-card animate-on-scroll">
+                    <div class="emergency-card-icon" style="background: rgba(232, 90, 90, 0.12)">
+                        <span>🆘</span>
+                    </div>
+                    <h4>Emergency Helpline</h4>
+                    <p>24/7 toll-free helpline for reporting animal cruelty, accidents, or emergencies.</p>
+                    <div class="emergency-contact">
+                        <span>📞 1800-123-4567 (Toll Free)</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Call Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- About Column -->
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🐾</span>
+                        <span class="logo-text">Paws & Hearts</span>
+                    </div>
+                    <p>Giving every paw a second chance. We connect rescued animals with loving families and build a compassionate community of animal lovers.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#pets">Adopt a Pet</a></li>
+                        <li><a href="#volunteer">Volunteer</a></li>
+                        <li><a href="#donations">Donate</a></li>
+                        <li><a href="#emergency">Emergency</a></li>
+                    </ul>
+                </div>
+                <!-- Adoption Resources -->
+                <div class="footer-links-col">
+                    <h4>Adoption Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#adoption-process">Adoption Process</a></li>
+                        <li><a href="#quiz">Pet Matching Quiz</a></li>
+                        <li><a href="#learning">Pet Care Guide</a></li>
+                        <li><a href="#rescue-stories">Rescue Stories</a></li>
+                        <li><a href="#lost-found">Lost & Found</a></li>
+                        <li><a href="#community">Success Stories</a></li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="footer-newsletter">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe to our newsletter for rescue updates, adoption tips, and heartwarming stories.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="newsletter-input-wrap">
+                            <input type="email" placeholder="your@email.com" required id="newsletter-email" aria-label="Email for newsletter">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </div>
+                    </form>
+                    <div class="footer-contact">
+                        <p>📧 hello@pawsandhearts.org</p>
+                        <p>📞 +91 98765 43210</p>
+                        <p>📍 Bangalore, India</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Paws & Hearts. All rights reserved. Made with ❤️ for animals.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Lightbox (used by JS) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close image viewer">&times;</button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- Inline failsafe: hide loader even if main.js is delayed/cached -->
+    <script>
+      (function() {
+        var loader = document.getElementById('loader');
+        if (!loader) return;
+        function hide() {
+          if (loader.classList.contains('fade-out')) return;
+          loader.classList.add('fade-out');
+          setTimeout(function() {
+            if (loader.parentNode) loader.parentNode.removeChild(loader);
+          }, 800);
+        }
+        // Hide on window load
+        window.addEventListener('load', hide);
+        // Hard safety: always hide after 2 seconds
+        setTimeout(hide, 2000);
+      })();
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
